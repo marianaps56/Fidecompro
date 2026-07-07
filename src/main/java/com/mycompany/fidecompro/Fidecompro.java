@@ -44,8 +44,7 @@ public class Fidecompro {
                     + "3. Salir\n\n"
                     + "Por favor seleccione una opción:",
                     "Inicio de sesión",
-                    JOptionPane.INFORMATION_MESSAGE
-            ));
+                    JOptionPane.INFORMATION_MESSAGE));
 
             switch (opcion) {
                 //El usuario ya está registrado en el sistema tal como Fiorella Flores o Daniel López
@@ -159,8 +158,7 @@ public class Fidecompro {
                 + "4. Crear Factura\n"
                 + "5. Cerrar Sesión\n",
                 "MENÚ PRINCIPAL",
-                JOptionPane.INFORMATION_MESSAGE
-                ));
+                JOptionPane.INFORMATION_MESSAGE));
 
             switch (opcionMenu) {
 
@@ -214,7 +212,8 @@ public class Fidecompro {
                 String nombreProducto = JOptionPane.showInputDialog("Ingrese el nombre del producto:");
 
                 String categoria = JOptionPane.showInputDialog(
-                "Categoría:\n"
+                null,
+                "Indique la categoría del producto:\n"
                 + "1. Alimentos\n"
                 + "2. Bebidas\n"
                 + "3. Frutas y verduras\n"
@@ -224,9 +223,9 @@ public class Fidecompro {
                 + "7. Higiene personal\n"
                 + "8. Bebés\n"
                 + "9. Mascotas\n"
-                + "10. Limpieza\n"
-                  
-                );
+                + "10. Limpieza\n",
+                "CATEGORÍAS",
+                JOptionPane.INFORMATION_MESSAGE);
 
                 String categoriaProducto = "";
 
@@ -285,7 +284,8 @@ public class Fidecompro {
 
                 productos.add(producto);
 
-                JOptionPane.showMessageDialog(null,"Producto registrado correctamente.");
+                JOptionPane.showMessageDialog(null,"Producto registrado correctamente.","Registro Exitoso",
+                JOptionPane.INFORMATION_MESSAGE);
 
                 break;
 
